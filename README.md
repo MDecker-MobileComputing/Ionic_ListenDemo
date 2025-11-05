@@ -2,7 +2,8 @@
 
 <br>
 
-Simple ionic app that demonstrates how to display dynamic data in lists using `*ngFor`.
+Diese Repository enthält ein [Ionic](https://ionicframework.com/)/Angular-Projekt für eine mobile App.
+Die App demonstriert, wie man dynamisch Listen mit `*ngFor` befüllt.
 
 <br>
 
@@ -17,24 +18,6 @@ Simple ionic app that demonstrates how to display dynamic data in lists using `*
 ![Screenshot 3](screenshot_3.png)  ![Screenshot 4](screenshot_4.png)
 
 ![Screenshot 5](screenshot_5.png)  ![Screenshot 6](screenshot_6.png)
-
-<br>
-
-----
-
-## Run the app locally ##
-
-Prerequisite: NPM package [`@ionic/cli`](https://www.npmjs.com/package/@ionic/cli) must be installed globally.
-
-<br>
-
-**Steps:**
-
-1. Clone the repository.
-
-2. Open shell in root folder of cloned repository and execute `npm install`.
-
-3. To run app locall in browser execute `ionic serve`.
 
 <br>
 
