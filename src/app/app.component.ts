@@ -8,10 +8,10 @@ import { Component } from '@angular/core';
 export class AppComponent {
   protected readonly appPages = [
 
-    { title: 'Länder'                , url: 'seite1', icon: 'document' },
-    { title: 'Länder und Hauptstädte', url: 'seite2', icon: 'document' },
-    { title: 'Länder größte Städte'  , url: 'seite3', icon: 'document' },
-    { title: 'Länder und Wiki-Seite' , url: 'seite4', icon: 'document' },
+    { title: 'Länder'                , url: 'seite1', icon: 'list' },
+    { title: 'Länder und Hauptstädte', url: 'seite2', icon: 'list' },
+    { title: 'Länder größte Städte'  , url: 'seite3', icon: 'list' },
+    { title: 'Länder und Wiki-Seite' , url: 'seite4', icon: 'list' }
 
     /*
     { title: 'Inbox', url: '/folder/Inbox', icon: 'mail' },
