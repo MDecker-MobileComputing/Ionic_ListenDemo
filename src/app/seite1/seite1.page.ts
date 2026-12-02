@@ -8,7 +8,6 @@ import { Component } from '@angular/core';
 })
 export class Seite1Page {
 
-
   /**
    * Array mit elementen Werten (d.h. keine Objekte mit Unterkomponenten),
    * die in `<ion-list>` dargestellt werden sollen.

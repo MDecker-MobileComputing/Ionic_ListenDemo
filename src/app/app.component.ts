@@ -6,6 +6,7 @@ import { Component } from '@angular/core';
   standalone: false,
 })
 export class AppComponent {
+  
   protected readonly appPages = [
 
     { title: 'Länder'                , url: 'seite1', icon: 'list' },

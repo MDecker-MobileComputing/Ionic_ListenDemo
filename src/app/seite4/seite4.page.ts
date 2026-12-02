@@ -40,9 +40,9 @@ export class Seite4Page {
    *
    * @param slider  Slider-Element, das zu schliessen ist.
    */
-  public onWikiSeiteOeffnen(url: string, slider: any) {
+  public onWikiSeiteOeffnen( url: string, slider: any ) {
 
-    window.open(url, "_system", "location=yes");
+    window.open( url, "_system", "location=yes" );
 
     slider.close();
   }
