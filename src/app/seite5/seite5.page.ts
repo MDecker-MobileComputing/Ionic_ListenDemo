@@ -1,36 +1,16 @@
-import { Component } from '@angular/core';
+import { Component, OnInit } from '@angular/core';
 
 @Component({
   selector: 'app-seite5',
   templateUrl: './seite5.page.html',
   styleUrls: ['./seite5.page.scss'],
-  standalone: false
+  standalone: false,
 })
-export class Seite5Page {
+export class Seite5Page implements OnInit {
 
-  /** Promise auf String-Array, wird mit ngFor dargestellt.  */
-  public stringArrayPromise = this.getStringArray();
+  constructor() { }
 
-
-  /**
-   * Methode liefert Promise auf String-Array mit 100 Elementen zurück.
-   * Die Strings lauten "Eintrag 1", "Eintrag 2", ..., "Eintrag 100".
-   */
-  public async getStringArray(): Promise<String[]> {
-
-    let resultArray:string[] = [];
-
-    const promise = new Promise<String[]>(function(resolveCallback, rejectCallback) {
-
-      for (let i = 1; i <= 100; i++) {
-
-        resultArray.push(`Eintrag ${i}`);
-      }
-
-      resolveCallback( resultArray );
-    });
-
-    return promise;
+  ngOnInit() {
   }
 
 }

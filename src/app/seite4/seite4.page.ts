@@ -1,11 +1,11 @@
 import { Component } from '@angular/core';
-import { IonItemSliding } from '@ionic/angular';
+
 
 @Component({
   selector: 'app-seite4',
   templateUrl: './seite4.page.html',
   styleUrls: ['./seite4.page.scss'],
-  standalone: false
+  standalone: false,
 })
 export class Seite4Page {
 
@@ -40,7 +40,7 @@ export class Seite4Page {
    *
    * @param slider  Slider-Element, das zu schliessen ist.
    */
-  public onWikiSeiteOeffnen(url: string, slider: IonItemSliding) {
+  public onWikiSeiteOeffnen(url: string, slider: any) {
 
     window.open(url, "_system", "location=yes");
 
