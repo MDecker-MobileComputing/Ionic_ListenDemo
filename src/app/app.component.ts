@@ -13,17 +13,7 @@ export class AppComponent {
     { title: 'Länder größte Städte'  , url: 'seite3', icon: 'list' },
     { title: 'Länder und Wiki-Seite' , url: 'seite4', icon: 'list' }
 
-    /*
-    { title: 'Inbox', url: '/folder/Inbox', icon: 'mail' },
-    { title: 'Outbox', url: '/folder/Outbox', icon: 'paper-plane' },
-    { title: 'Favorites', url: '/folder/Favorites', icon: 'heart' },
-    { title: 'Archived', url: '/folder/Archived', icon: 'archive' },
-    { title: 'Trash', url: '/folder/Trash', icon: 'trash' },
-    { title: 'Spam', url: '/folder/Spam', icon: 'warning' },
-     */
   ];
-
-  //protected readonly labels = ['Family', 'Friends', 'Notes', 'Work', 'Travel', 'Reminders'];
 
   constructor() {}
 }
