@@ -38,7 +38,7 @@ import {
   ɵɵrepeaterTrackByIdentity,
   ɵɵtext,
   ɵɵtextInterpolate
-} from "./chunk-HY25CVM3.js";
+} from "./chunk-7HNKEDRF.js";
 import "./chunk-MMCPGS75.js";
 import "./chunk-ZS6M2BLQ.js";
 import "./chunk-ERG3HCYP.js";
@@ -87,8 +87,7 @@ var _AppComponent = class _AppComponent {
       { title: "L\xE4nder", url: "seite1", icon: "list" },
       { title: "L\xE4nder und Hauptst\xE4dte", url: "seite2", icon: "list" },
       { title: "L\xE4nder gr\xF6\xDFte St\xE4dte", url: "seite3", icon: "list" },
-      { title: "L\xE4nder und Wiki-Seite", url: "seite4", icon: "list" },
-      { title: "Rechner\xFCbungen", url: "rechneruebung", icon: "globe" }
+      { title: "L\xE4nder und Wiki-Seite", url: "seite4", icon: "list" }
     ];
   }
 };
@@ -152,23 +151,19 @@ var routes = [
   },
   {
     path: "seite1",
-    loadChildren: () => import("./chunk-AKQMN53U.js").then((m) => m.Seite1PageModule)
+    loadChildren: () => import("./chunk-SK2ZUC2U.js").then((m) => m.Seite1PageModule)
   },
   {
     path: "seite2",
-    loadChildren: () => import("./chunk-PO6N3ROV.js").then((m) => m.Seite2PageModule)
+    loadChildren: () => import("./chunk-5N4QQUPE.js").then((m) => m.Seite2PageModule)
   },
   {
     path: "seite3",
-    loadChildren: () => import("./chunk-5EUF7E4E.js").then((m) => m.Seite3PageModule)
+    loadChildren: () => import("./chunk-BMO6MHD2.js").then((m) => m.Seite3PageModule)
   },
   {
     path: "seite4",
-    loadChildren: () => import("./chunk-IVKDNDUE.js").then((m) => m.Seite4PageModule)
-  },
-  {
-    path: "rechneruebung",
-    loadChildren: () => import("./chunk-POY3YOM3.js").then((m) => m.RechneruebungPageModule)
+    loadChildren: () => import("./chunk-447YYZNV.js").then((m) => m.Seite4PageModule)
   }
 ];
 var _AppRoutingModule = class _AppRoutingModule {
@@ -218,5 +213,5 @@ var AppModule = _AppModule;
 
 // src/main.ts
 platformBrowser().bootstrapModule(AppModule).catch((err) => console.log(err));
-//# debugId=a60b2d3f-5008-5705-805a-97a628338ff9
+//# debugId=e0633297-c71f-584a-8c7f-df14cc6e20b7
 //# sourceMappingURL=main.js.map

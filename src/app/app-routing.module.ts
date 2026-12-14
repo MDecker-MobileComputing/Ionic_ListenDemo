@@ -22,10 +22,6 @@ const routes: Routes = [
   {
     path: 'seite4',
     loadChildren: () => import('./seite4/seite4.module').then( m => m.Seite4PageModule)
-  },
-  {
-    path: 'rechneruebung',
-    loadChildren: () => import('./rechneruebung/rechneruebung.module').then( m => m.RechneruebungPageModule)
   }
 ];
 

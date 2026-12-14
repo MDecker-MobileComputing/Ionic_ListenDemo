@@ -28,7 +28,7 @@ import {
   ɵɵtemplate,
   ɵɵtext,
   ɵɵtextInterpolate
-} from "./chunk-HY25CVM3.js";
+} from "./chunk-7HNKEDRF.js";
 import "./chunk-MMCPGS75.js";
 import "./chunk-ZS6M2BLQ.js";
 import "./chunk-ERG3HCYP.js";
@@ -160,4 +160,4 @@ export {
   Seite1PageModule
 };
 //# debugId=938425db-48c2-5c30-86cd-9e9bcf56a36b
-//# sourceMappingURL=chunk-AKQMN53U.js.map
+//# sourceMappingURL=chunk-SK2ZUC2U.js.map
